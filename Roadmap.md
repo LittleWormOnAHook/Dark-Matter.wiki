@@ -59,7 +59,7 @@ Dates are approximate and come from the project's git history on branch `cursor/
 ## 🟡 In progress
 
 - **UI Toolkit cutover:** removing leftover uGUI and legacy currency naming.
-- **Controller and console parity:** gamepad works on PC, but PS5/Xbox certification isn't done.
+- **Platforms and controllers:** PC and Mac come first; gamepad works on PC. Xbox and PlayStation come later.
 - **Building system:** more pieces and tuning. Building Control Panel Craft/Changes tabs are lighter than designed. Material skill gates are TBD. Tickets: 6 done, 11 in progress, 24 backlog (Sep 30).
 - **Weather:** the crisis HUD and a debug phase command exist. The live WeatherDirector storm scheduler isn't finished.
 - **Surface encounters:** per-biome tables and the danger-budget director.
@@ -95,6 +95,8 @@ All **16 phases** of the [Combat Plan](Combat-Plan): audit → core combat and s
 W0 data schemas → W1 main map shell → W2 first regions (B6/B1/B2) and first pets → W3 heat/ash biomes → W4 polar biome and night cycle → W5 underground strata 1–3 → W6 late-game ruins, vaults and full pet roster → W7 director polish → W8 vehicles (Io Buggy), console and DLC hooks.
 
 ### Other
+- **Xbox and PlayStation** versions (after PC and Mac).
+- **Rebreather:** the mask comes off automatically in some areas (oxygen is needed in most).
 - A second map for underground passages.
 - Equippable environmental suit gear.
 - Purification Hub depth (Saturation and Strain).

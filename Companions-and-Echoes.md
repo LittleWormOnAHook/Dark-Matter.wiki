@@ -9,7 +9,7 @@
 - Up to **25 companions**: about 12–13 **workers** (a labour pool with a shared Strain meter) and about 12–13 **skilled** companions (named and upgradable).
 - **Trio:** three skilled companions go on surface expeditions with you. You can **switch** who fills the three slots. Trio members face oxygen, all four pressures and surface threats.
 - **Base:** up to **22 companions** stay at the base camp. Routine surface hazards don't affect them, but sulfur storms, Resonance Supercells, building damage and Strain do. Building damage **injures, never kills**.
-- **Starter:** a new game gives **5000 AC** to choose **1 starter skilled companion**.
+- **Starter:** you start with **0 AC and no inventory**. A new game still loads **1 starter skilled companion** (not bought with AC).
 
 ## Classes
 

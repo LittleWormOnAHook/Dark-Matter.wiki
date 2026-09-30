@@ -43,11 +43,11 @@ The 80/20 rule, reusable system hierarchy (one interaction system, one inventory
 
 | Area | Lock |
 |------|------|
-| **Platforms** | PC primary (KBM, optional gamepad). PS5/Xbox with gamepad-first parity. No mobile. *(`System_Requirements.md` also lists macOS.)* |
-| **Economy** | **Aether Credits only.** Starter 5000 AC buys 1 skilled companion. Optional in-app purchases later would be AC only. No external wallets or crypto |
-| **Tech** | Unity 6 + **HDRP**. **No NavMesh.** Aggregate base simulation. **UI Toolkit** for all player-facing UI |
-| **Art** | Semi-low-poly modular: 2–3 base meshes + attachments + material swaps |
-| **Survival** | Oxygen always on. Four pressures: Radiation, Cold/Heat (**one thermal meter**), Volcano, Sulfur |
+| **Platforms** | PC and Mac first (keyboard and mouse, optional gamepad). Xbox and PlayStation later, with gamepad-first parity. No mobile |
+| **Economy** | Aether Credits (AC) only. Player starts with 0 AC and no inventory. Optional in-app purchases later would be AC only. |
+| **Tech** | Unity 6 + **HDRP**. **No NavMesh** (a few legacy helper scripts are unused leftovers). Aggregate base simulation. **UI Toolkit** for all player-facing UI |
+| **Art** | Full-scale AAA, semi-high-definition art. Modular pieces with attachments and material swaps where useful. |
+| **Survival** | Oxygen is needed in most areas. In some areas Kade's Rebreather mask comes off automatically. Four pressures: Radiation, Cold/Heat (**one thermal meter**), Volcano, Sulfur |
 | **Weather (A2b)** | 10 events. Only a **Sulfur Storm** or **Resonance Supercell** fully pauses the base |
 | **Threats** | Alien life forms and AI androids. Weighted random surface encounters with patrol routes |
 | **Roster** | Up to 25: about 12–13 workers, about 12–13 skilled. Trio of 3 on expeditions, up to 22 at base |
@@ -67,7 +67,7 @@ The 80/20 rule, reusable system hierarchy (one interaction system, one inventory
 The GDD's Appendix B was synced to the build on Sep 30, 2026 and gained a **B6 "Implementation Status"** section with Shipped / In progress / Planned lists.
 
 - **Done (B1):** third-person movement and combat, melee and ranged projectile pipeline, enemy AI with death/loot/respawn, survival stats, exposure zones and HUD, inventory/hotbar/toolbar, crafting, journal/map/quests, save/load, AC economy, roster and trio, companions, Echoes, hovercraft, Building Control Panel shell, main menu, HDRP, no NavMesh. **Newly listed:** the building system (Hold-B build mode, UI Toolkit build hotbar, Stone/Iron/Silicate styles, 4 m snap, Alt + scroll rotate, Right Alt finishes, build bar), force field doors, generator and base power, Build Hub, storage crates, **Genesis Studio**, gaits/climb/dash/jetpack/landing, death overlay, Io clock, Hot Cross HUD, nine ammo types, skill tree, vendors, fog of war, creatures and streamed terrain tiles.
-- **Partial (B2):** legacy currency UI, Building Control Panel depth, weather scheduler, encounter biome tables, pet fold, console parity, UI Toolkit cutover. **Newly listed:** later building tiers and skill gates, and which scene is canonical (TBD).
+- **Partial (B2):** legacy currency UI, Building Control Panel depth, weather scheduler, encounter biome tables, pet fold, console parity, UI Toolkit cutover. **Newly listed:** later building tiers and skill gates. The main scene is **Dark Matter Genesis v1.6.5**.
 - **Not started (B3):** full Io biome world, underground map, suit gear, Command Center simulation, live storm scheduler, full building materialization, the dormant-machine storyline, Memory Cores and Resonance Events, Communications runtime, world seed persistence, the Experience module and the [Combat Plan](Combat-Plan) overhaul.
 - **Save version:** 23 (10 slots with Continue, plus 2 autosaves). See [Save System](Save-System) and [Roadmap](Roadmap).
 

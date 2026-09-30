@@ -1,6 +1,6 @@
 # Player Movement and Controls
 
-**Status:** ✅ Shipped (movement, climbing, jetpack, landing) · 🟡 Console/gamepad parity in progress
+**Status:** ✅ Shipped (movement, climbing, jetpack, landing) · 🟡 Gamepad polish in progress
 
 ## Foundation
 
@@ -36,11 +36,11 @@ Jetpack use gives a grace window, so a lethal-height landing counts as a hard la
 
 ## Input schemes
 
-- **Keyboard and mouse** is primary on PC. **Gamepad** is optional on PC and required on consoles.
+- **Keyboard and mouse** is primary on PC. **Gamepad** is optional on PC and Mac, and required on Xbox and PlayStation.
 - The game detects whether you're using keyboard/mouse or a gamepad and switches cleanly (Invector's generic input is muted on gamepad).
 - A **controller fix pack** landed Sep 20 (menu navigation, journal gamepad navigation, input routing).
 - The main menu has a **Controls** reference panel with separate keyboard/mouse and gamepad sheets, and bindings are editable in Genesis Studio → **Controls / Bindings**.
-- Console (PS5/Xbox) certification is **not done yet**.
+- Platforms: **PC and Mac first**, Xbox and PlayStation later.
 
 ## Handy keys (current build)
 

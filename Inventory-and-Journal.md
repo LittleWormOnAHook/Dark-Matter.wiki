@@ -43,7 +43,7 @@ The Journal is the main full-screen hub. Its tabs, straight from the code:
 ## Vendors and storage
 
 - **AC vendors** (Sep 20): shop NPCs with their own stock, pricing and a UI Toolkit shop screen. Each vendor has a **buy log** of pickups, kept separate from shop stock.
-- **Aether Credits** are the only currency. Legacy wallet naming is still being cleaned out of some older UI (🟡).
+- **Aether Credits** are the only currency. Legacy currency naming is still being cleaned out of some older UI (🟡).
 - **Camp storage crates** save their contents per crate. The generator can refuel from crates in range.
 
 ## Planned or open

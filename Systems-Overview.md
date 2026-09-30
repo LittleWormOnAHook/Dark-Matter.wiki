@@ -12,7 +12,7 @@ This page lists every major system in *Dark Matter: Genesis* and its current sta
 | Walk / jog / sprint gaits | ✅ | Slow walk by default, hold Shift to jog, double-tap Shift to sprint | [Player Movement and Controls](Player-Movement-and-Controls) |
 | Jump and landing | ✅ | Landing reacts to fall height: short hop, hard landing with damage, or lethal fall into ragdoll | [Player Movement and Controls](Player-Movement-and-Controls) |
 | Climb, dash, jetpack | ✅ | Free-cling climbing and mantling, dash, jetpack with fuel | [Player Movement and Controls](Player-Movement-and-Controls) |
-| Keyboard/mouse and gamepad input | 🟡 | Automatic switching between schemes and a controller fix pack are in. Console certification isn't done | [Player Movement and Controls](Player-Movement-and-Controls) |
+| Keyboard/mouse and gamepad input | 🟡 | Automatic switching between schemes and a controller fix pack are in. PC and Mac first; Xbox and PlayStation later | [Player Movement and Controls](Player-Movement-and-Controls) |
 | Death and respawn | ✅ | GAME OVER screen with Bio Gel revive, Retry or End Game | [Survival](Survival#death-and-respawn) |
 
 ## Survival and world
@@ -114,13 +114,11 @@ This page lists every major system in *Dark Matter: Genesis* and its current sta
 
 ## Where docs and code differ
 
-On **Sep 30, 2026** the project's design docs (GDD 5.0 Appendix B plus a new B6 status section, Game Summary, Game Breakdown, the Building scope plan and tickets, and the README) were updated to match the build. The earlier drift is fixed: save version 23, the building system and Genesis Studio, three live building styles, and streamed terrain. These open points remain:
+On **Sep 30, 2026** the project's design docs (GDD 5.0 Appendix B plus a new B6 status section, Game Summary, Game Breakdown, the Building scope plan and tickets, and the README) were updated to match the build. The earlier drift is fixed: save version 23, the building system and Genesis Studio, three live building styles, and streamed terrain. Resolved the same day: the main scene is **Dark Matter Genesis v1.6.5**; platforms are **PC and Mac first, Xbox and PlayStation later**; NavMesh isn't used (the legacy helper scripts are unused leftovers). These open points remain:
 
 - **Building design vs build:** the scope plan still describes a 1 m grid, multitool construction and drain-while-holding as its target. The build uses a 4 m lattice, Hold B with the hotbar, and pays when the hold completes. See [Building System](Building-System#design-docs-vs-build).
-- **Scene:** the working scene is `Dark Matter Genesis v1.6.5`, but Build Settings still list v1.6 first. Which one is canonical is TBD.
-- **Navigation:** the GDD says "no NavMesh". A couple of legacy NavMesh safety/cleanup helpers are still in the code.
-- **Platforms:** the GDD says PC + PS5/Xbox. `System_Requirements.md` adds macOS.
-- **Starter AC:** one GDD line says new games start with 0 AC, while the other locks say 5000 AC. Not resolved yet.
+- **Starter AC:** the design is 0 AC and no inventory at a new game. The code still sets a small starter grant (200 AC), and the starter-companion screen shows an old credit label. Code follow-up TBD.
+- **Rebreather:** oxygen is needed in most areas, and the Rebreather mask should come off automatically in some. That behaviour isn't in the code yet.
 
 ---
 

@@ -28,7 +28,7 @@ Wrecks and remnants of earlier expeditions are scattered across the surface as a
 
 ## Hazards
 
-**Always on:** oxygen.
+**Oxygen:** needed in most areas. In some areas Kade's Rebreather mask comes off automatically.
 
 **Four environmental pressures** (what a zone *is*): **Radiation**, **Cold/Heat** (a single thermal meter from cold pole to heat pole), **Volcano** (lava exposure, eruption heat, tremor stress) and **Sulfur** (corrosive saturation).
 
