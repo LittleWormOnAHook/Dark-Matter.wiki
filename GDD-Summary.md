@@ -1,6 +1,6 @@
 # GDD Summary
 
-A condensed, **spoiler-light** summary of the project's single authoritative design document: **Studio Master GDD 5.0** (`Assets/_Project/GAME_DESIGN_DOCUMENT_5.0.txt`, "Production Bible", refreshed September 2026). Story-critical details from the GDD are left out on purpose.
+A condensed, **spoiler-light** summary of the project's single authoritative design document: **Studio Master GDD 5.0** (`Assets/_Project/GAME_DESIGN_DOCUMENT_5.0.txt`, "Production Bible", status refresh Sep 30, 2026). Story-critical details from the GDD are left out on purpose.
 
 ## 1. Product identity
 
@@ -62,12 +62,14 @@ The 80/20 rule, reusable system hierarchy (one interaction system, one inventory
 
 **Open questions** (from the GDD): terrain strategy, the exact starter companion offer list, and polish for Science Specialist and Med Tech kits.
 
-## 8. Progress (Appendix B, with code notes)
+## 8. Progress (Appendix B, refreshed Sep 30, 2026)
 
-- **Done (B1):** third-person movement and combat, melee and ranged projectile pipeline, enemy AI with death/loot/respawn, survival stats, exposure zones and HUD, inventory/hotbar/toolbar, crafting, journal/map/quests, save/load, AC economy, roster and trio, companions, Echoes, hovercraft, Building Control Panel shell, main menu, HDRP, no NavMesh.
-- **Partial (B2):** legacy currency UI, Building Control Panel depth, weather scheduler, encounter biome tables, pet fold, console parity, UI Toolkit cutover.
-- **Not started (B3):** full Io biome world, underground map, suit gear, Command Center simulation, live storm scheduler, materialization pipeline, the dormant-machine storyline, Memory Cores and Resonance Events, Communications runtime, world seed persistence.
-- **Since the GDD refresh, the code has also shipped:** the modular **building system** (build mode, Stone/Iron/Silicate kits, force fields, generator power, Build Hub), **Genesis Studio**, the **Hot Cross**, AC vendors and the Io clock. Save version is now 23. See [Roadmap](Roadmap).
+The GDD's Appendix B was synced to the build on Sep 30, 2026 and gained a **B6 "Implementation Status"** section with Shipped / In progress / Planned lists.
+
+- **Done (B1):** third-person movement and combat, melee and ranged projectile pipeline, enemy AI with death/loot/respawn, survival stats, exposure zones and HUD, inventory/hotbar/toolbar, crafting, journal/map/quests, save/load, AC economy, roster and trio, companions, Echoes, hovercraft, Building Control Panel shell, main menu, HDRP, no NavMesh. **Newly listed:** the building system (Hold-B build mode, UI Toolkit build hotbar, Stone/Iron/Silicate styles, 4 m snap, Alt + scroll rotate, Right Alt finishes, build bar), force field doors, generator and base power, Build Hub, storage crates, **Genesis Studio**, gaits/climb/dash/jetpack/landing, death overlay, Io clock, Hot Cross HUD, nine ammo types, skill tree, vendors, fog of war, creatures and streamed terrain tiles.
+- **Partial (B2):** legacy currency UI, Building Control Panel depth, weather scheduler, encounter biome tables, pet fold, console parity, UI Toolkit cutover. **Newly listed:** later building tiers and skill gates, and which scene is canonical (TBD).
+- **Not started (B3):** full Io biome world, underground map, suit gear, Command Center simulation, live storm scheduler, full building materialization, the dormant-machine storyline, Memory Cores and Resonance Events, Communications runtime, world seed persistence, the Experience module and the [Combat Plan](Combat-Plan) overhaul.
+- **Save version:** 23 (10 slots with Continue, plus 2 autosaves). See [Save System](Save-System) and [Roadmap](Roadmap).
 
 ## The World Engine
 

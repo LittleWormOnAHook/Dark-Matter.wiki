@@ -29,7 +29,7 @@ From the fields in `GameSaveData` and the build/storage save helpers:
 - **Storage crate** contents (per crate)
 - **Io clock** (day, hour, minute)
 
-Saves are versioned. The code is at **save version 23**. GDD Appendix B still mentions v17, which is out of date.
+Saves are versioned. The code is at **save version 23**. The GDD's Appendix B was corrected from v17 to v23 on Sep 30, 2026.
 
 ## Planned
 

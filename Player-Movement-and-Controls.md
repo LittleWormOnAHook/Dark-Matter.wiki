@@ -47,6 +47,10 @@ Jetpack use gives a grace window, so a lethal-height landing counts as a hard la
 | Action | Key |
 |--------|-----|
 | Build mode | Hold **B** |
+| Build a piece (build mode) | Hold **left-click** (build bar fills) |
+| Destroy a piece (build mode) | Hold **right-click** (refunds the cost) |
+| Rotate a piece (build mode) | **Left Alt** + scroll |
+| Cycle finishes (build mode) | **Right Alt** |
 | Binoculars | Tap **B** |
 | Scanner | **N** |
 | Interact / doors / generator | **E** |

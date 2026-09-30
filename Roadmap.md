@@ -1,6 +1,6 @@
 # Roadmap
 
-Dates are approximate and come from the project's git history on branch `cursor/wip-clean-20260919` (latest commit Sep 28, 2026). Future items have no dates. **No release date has been set (TBD).**
+Dates are approximate and come from the project's git history on branch `cursor/wip-clean-20260919` (latest commit Sep 28, 2026; working tree scanned Sep 30, 2026). Future items have no dates. **No release date has been set (TBD).**
 
 ## ✅ Shipped
 
@@ -48,17 +48,19 @@ Dates are approximate and come from the project's git history on branch `cursor/
 - Controller fix pack. **Io clock, AC vendors, camp storage crate, shop UI** (Sep 20).
 - Gameplay AI locked to authored logic (Sep 22).
 - **Building system:**
-  - Hold-B stone build mode with snapping and a UI Toolkit hotbar (Sep 25).
+  - Hold-B stone build mode with snapping and a UI Toolkit hotbar, Left Alt + scroll rotate (Sep 25).
   - Death and level-up screens moved to UI Toolkit (Sep 25).
   - Style libraries (Stone / Iron / Silicate), saving built pieces, 24 new kit pieces, double doors, 8 m gates, half foundations (Sep 26).
   - **Force field doors**, **generator and base power**, **Build Hub zone**, moving equipment, powered lights, ramps (Sep 26–27).
   - **8-piece mesh upgrade** for all styles, multi-material slots, finishes on Right Alt (Sep 28).
+  - By Sep 28: hold-to-build bar, hold-to-destroy with refund, force field door / double door / hatch variants (exact dates TBD).
+- **Docs sync (Sep 30):** the project's GDD 5.0 Appendix B (plus a new B6 status section), Game Summary, Game Breakdown, Building scope plan and tickets, and README now match the build.
 
 ## 🟡 In progress
 
 - **UI Toolkit cutover:** removing leftover uGUI and legacy currency naming.
 - **Controller and console parity:** gamepad works on PC, but PS5/Xbox certification isn't done.
-- **Building system:** more pieces and tuning. Building Control Panel Craft/Changes tabs are lighter than designed. Material skill gates are TBD.
+- **Building system:** more pieces and tuning. Building Control Panel Craft/Changes tabs are lighter than designed. Material skill gates are TBD. Tickets: 6 done, 11 in progress, 24 backlog (Sep 30).
 - **Weather:** the crisis HUD and a debug phase command exist. The live WeatherDirector storm scheduler isn't finished.
 - **Surface encounters:** per-biome tables and the danger-budget director.
 - **Pets:** folding pets into the companion trio presentation.
@@ -75,7 +77,7 @@ All **16 phases** of the [Combat Plan](Combat-Plan): audit → core combat and s
 
 ### Building
 - **Force field Pentashield upgrade** (details TBD).
-- Blueprint learning from wrecks, map pickups and quests. Hold-to-construct materialization.
+- Blueprint learning from wrecks, map pickups and quests. Full materialization (ghost first, resources drain during the hold, "un-dissolve" effect). A short build bar already ships.
 - More tiers (Steel, Amalgam), skill gates and in-place tier upgrades.
 - Complete-structure kits and vital machines. Key facilities (Command Center, Purification Hub, Medical Facility, Science Labs and more). Attachment modules.
 
@@ -99,4 +101,4 @@ W0 data schemas → W1 main map shell → W2 first regions (B6/B1/B2) and first 
 
 ---
 
-*Sources: git log Jun 25 – Sep 28, 2026 (`git log --oneline`); GDD 5.0 Appendix B (B1–B5); `World_Engine_Disk_Status.md`; `Io_World_Content_Executive_Summary.md`; `DMG_Building_System_Scope_Plan.md`; `DMG_Combat_Plan_v2.md`. The Pentashield item was added at the developer's direction (it isn't in the docs or code yet).*
+*Sources: git log Jun 25 – Sep 28, 2026 (`git log --oneline`); working-tree scan Sep 30, 2026; GDD 5.0 Appendix B (B1–B6); `World_Engine_Disk_Status.md`; `Io_World_Content_Executive_Summary.md`; `DMG_Building_System_Scope_Plan.md`; `DMG_Combat_Plan_v2.md`. The Pentashield item was added at the developer's direction (it isn't in the docs or code yet).*
