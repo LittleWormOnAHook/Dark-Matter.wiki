@@ -1,4 +1,28 @@
-**[Combat Player Manual](Home)**
+**[Dark Matter: Genesis](Home)**
+
+**The Game**
+
+- [Game Overview](Game-Overview)
+- [Story Premise](Story-Premise)
+- [World and Setting](World-and-Setting)
+- [GDD Summary](GDD-Summary)
+- [Roadmap](Roadmap)
+- [Systems Overview](Systems-Overview)
+  - [Movement and Controls](Player-Movement-and-Controls)
+  - [Survival](Survival)
+  - [Inventory and Journal](Inventory-and-Journal)
+  - [Weapons and Ammo](Weapons-and-Ammo)
+  - [Building System](Building-System)
+  - [Exploration and Tools](Exploration-and-Tools)
+  - [AI and Creatures](AI-and-Creatures)
+  - [Companions and Echoes](Companions-and-Echoes)
+  - [Progression and Skills](Progression-and-Skills)
+  - [UI and HUD](UI-and-HUD)
+  - [Save System](Save-System)
+  - [Genesis Studio](Genesis-Studio)
+  - [Combat Plan](Combat-Plan)
+
+**Combat Player Manual**
 
 - [About This Manual](About-This-Manual)
 - [Welcome to Genesis Combat](Welcome)

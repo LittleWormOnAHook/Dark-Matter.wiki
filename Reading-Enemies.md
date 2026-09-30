@@ -3,10 +3,6 @@
 
 Genesis enemies aren't targets on rails. They see, listen, remember and lose their nerve. Learning to read them is the difference between a brawl and a clean win.
 
-![HUD concept: health, power and the three-segment Momentum meter, with the green Sick Stick ready icon and an awareness icon over an enemy](images/hud_momentum.png)
-
-*Concept art — not final. The HUD: health, power, the three-segment gold Momentum meter, the green Sick Stick ready icon and an enemy awareness icon.*
-
 ## Awareness icons
 
 A small icon above an enemy shows how aware it is of you. There are four stages:

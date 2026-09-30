@@ -3,10 +3,6 @@
 
 You don't have to fight alone. Up to **three companions**, the **Pioneers**, can join your party. They think the same way enemies do (they see, hear, remember and have personalities), except they're on your side.
 
-![Companion party concept: the player in front with a Tactician, Tank and Medic behind, and the command radial](images/companion_party.png)
-
-*Concept art — not final. A three-companion party and the command radial.*
-
 ## Roles and party buffs
 
 Each companion has a **role** that gives your whole party a buff. The same buff **doesn't stack twice**, so two Medics won't double your regen.

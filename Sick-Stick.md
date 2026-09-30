@@ -3,10 +3,6 @@
 
 Every hero has a signature move. Yours makes enemies throw up.
 
-![The Sick Stick concept: an alien enemy bent over, puking green, stunned](images/sick_stick.png)
-
-*Concept art — not final. A textbook Sick Stick: bent over, puking, stunned.*
-
 ## Readying the Sick Stick
 
 The Sick Stick works **with any weapon equipped**. Your holstered stick comes out for a quick swap-strike. Meet **any one** of these conditions to ready it:

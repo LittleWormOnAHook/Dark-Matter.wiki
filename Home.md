@@ -1,10 +1,39 @@
-# Dark Matter: Genesis — Combat Player Manual
+# Dark Matter: Genesis Wiki
+
+Welcome to the wiki for **Dark Matter: Genesis**, a companion-driven survival RPG set on Jupiter's moon Io in 2160, made by Dark Matter Studios.
+
+## The Game
+
+**Start here**
+
+- [Game Overview](Game-Overview): pitch, genre, pillars, core loop, platforms, the Living World
+- [Story Premise](Story-Premise): the setup and tone (spoiler-light)
+- [World and Setting](World-and-Setting): Io, biomes, hazards and weather
+- [GDD Summary](GDD-Summary): a condensed game design document
+- [Roadmap](Roadmap): shipped, in progress and planned
+
+**Systems**
+
+- [Systems Overview](Systems-Overview): every system with its status
+- [Player Movement and Controls](Player-Movement-and-Controls)
+- [Survival](Survival)
+- [Inventory and Journal](Inventory-and-Journal)
+- [Weapons and Ammo](Weapons-and-Ammo)
+- [Building System](Building-System)
+- [Exploration and Tools](Exploration-and-Tools)
+- [AI and Creatures](AI-and-Creatures)
+- [Companions and Echoes](Companions-and-Echoes)
+- [Progression and Skills](Progression-and-Skills)
+- [UI and HUD](UI-and-HUD)
+- [Save System](Save-System)
+- [Genesis Studio](Genesis-Studio)
+- [Combat Plan (planned)](Combat-Plan)
+
+## Combat Player Manual
 
 **Version 1.0** · September 30, 2026 · Running manual: Combat chapters
 
-> **Status:** The combat system described here is in planning and not yet built. Every number is a starting value that will change as the game is balanced. All artwork is concept art, not final.
-
-## Chapters
+> **Status:** The combat system described here is in planning and not yet built. Every number is a starting value that will change as the game is balanced.
 
 1. [About This Manual](About-This-Manual)
 2. [Welcome to Genesis Combat](Welcome)
@@ -28,4 +57,4 @@
 
 ---
 
-*Generated from `DMG_Player_Manual.md` by `build_manual.py`. Edit the master file, not these pages.*
+*The game pages are drawn from the project's design documents and code (status as of Sep 28, 2026). The combat manual chapters are generated from `DMG_Player_Manual.md` by `build_manual.py`. Edit the master file, not those pages.*

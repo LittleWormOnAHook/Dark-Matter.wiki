@@ -3,10 +3,6 @@
 
 Your weapons can carry one of five elements. Each looks, sounds and behaves differently, and each changes how enemies and the world react.
 
-![Element icon strip concept: Plasma orange, Cryo cyan, Energy violet, Laser red, Ion white-blue](images/elements_strip.png)
-
-*Concept art — not final. The five elements and their colours.*
-
 ## The five elements
 
 | Element | Colour | Runs on | Identity | Critical hit | In the world |

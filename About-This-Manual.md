@@ -3,7 +3,7 @@
 
 This is the **running player manual** for *Dark Matter: Genesis*. It grows as the game grows. Version 1.0 covers **combat**: fighting, reading enemies, Momentum, finishers, the Sick Stick, weapons, elements, skills, upgrades, companions and the creatures and factions you will meet. Later versions will add exploration, building, crafting and the rest of Genesis.
 
-> **Status:** The combat system in this manual is **in planning and not yet built**. Everything here describes the intended design. Every number (seconds, percentages, stun lengths) is a **starting value** and will be tuned as the game is balanced. All images are **concept art, not final**.
+> **Status:** The combat system in this manual is **in planning and not yet built**. Everything here describes the intended design. Every number (seconds, percentages, stun lengths) is a **starting value** and will be tuned as the game is balanced.
 
 ## Changelog
 

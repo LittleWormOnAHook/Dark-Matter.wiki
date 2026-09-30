@@ -3,10 +3,6 @@
 
 Your skills change **how you fight**. There are **four branches** of about **12-15 skills** each, plus an **Elemental Mastery** panel. Every skill shows its exact numbers, so you always know what you're buying.
 
-![Skill tree concept: four branches, Blade, Control, Marksman and Survival, around the player, with the Elemental Mastery panel](images/skill_tree.png)
-
-*Concept art — not final. Four branches and the Elemental Mastery panel.*
-
 ## The four branches
 
 | Branch | Focus | Example skills |

@@ -3,10 +3,6 @@
 
 A finisher ends a fight with style. It costs **one Momentum segment** and plays out as a **synced animation** between you and your target.
 
-![Finisher window concept: the gold-white fractured dark-matter sigil over a kneeling enemy's chest](images/finisher_sigil.png)
-
-*Concept art — not final. The finisher window: gold-white dark-matter sigil, rim glow and the knee-buckle pose.*
-
 ## When can you finish?
 
 A finisher is available on an enemy that is:
