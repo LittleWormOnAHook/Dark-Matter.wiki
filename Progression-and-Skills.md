@@ -11,7 +11,7 @@
 - **Stat scaling:** max vitals scale with level, and weapon damage gets **+3% per level** above 1.
 - **Level gates:** some skills, equipment and recipes need a minimum level, with a "requires level" popup (Aug 15).
 - **Level-up** popup and XP toasts (UI Toolkit, Sep 25).
-- The current new-game starting level is a **testing value**. The code notes it will be reset for the demo or ship build.
+- **Starting level:** a new game starts at **level 1** by design. The code currently starts at level 5 (with 200 AC and starting items); these are **testing values**, to be reset before release.
 
 ## Skill tree
 

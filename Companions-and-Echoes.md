@@ -9,7 +9,8 @@
 - Up to **25 companions**: about 12–13 **workers** (a labour pool with a shared Strain meter) and about 12–13 **skilled** companions (named and upgradable).
 - **Trio:** three skilled companions go on surface expeditions with you. You can **switch** who fills the three slots. Trio members face oxygen, all four pressures and surface threats.
 - **Base:** up to **22 companions** stay at the base camp. Routine surface hazards don't affect them, but sulfur storms, Resonance Supercells, building damage and Strain do. Building damage **injures, never kills**.
-- **Starter:** you start with **0 AC and no inventory**. A new game still loads **1 starter skilled companion** (not bought with AC).
+- **Starting crew:** Kade lands on Io with **2 companions**, the two survivors of the Mars escape. You start with **0 AC, level 1 and no inventory**.
+- **New companions:** no other companions are available until you find **Neural Echoes** and restore them from ethereal back to corporeal form (see below).
 
 ## Classes
 
@@ -34,11 +35,12 @@ Prototype kits exist for **Med Tech** (Field Triage, Injury Stabilize), **Logist
 - **Health and injury:** companion health HUD, an injury handler and Science Lab recovery.
 - **Roster and trio UI:** roster panel with drag and drop into trio slots, detailed view and circular portraits. There's also an expedition command input.
 - **Group buffs:** a companion buff registry and group buff service.
+- **Old starter screen:** the starter-companion pick screen from earlier builds is a **retired leftover**. The design start is Kade plus his two companions.
 - **Editor tools:** companion prefab generator and tool window, class profiles, and a companion catalogue in [Genesis Studio](Genesis-Studio).
 
 ## Neural Echoes
 
-**Neural Echoes** are imprints of failed Io expeditions and earlier inhabitants. You **rescue and bring them back**. Hiring from a shop menu isn't the main way to get them.
+**Neural Echoes** are imprints of failed Io expeditions and earlier inhabitants. You find them in an **ethereal** form and restore them to **corporeal** form. Apart from Kade's two starting companions, that's the only way to gain companions.
 
 - ✅ **Procedural generation:** name format *[Io Prefix] [Core Name] [Designation]*, plus class, stats, abilities, a backstory fragment, a material tint and modular attachments.
 - ✅ Echo **world entities**, an **Echo signal** registry and spawner, a rescue reveal UI, an **Echoes** journal tab, and an **Echo chronicle** that records events and survives save/load.
@@ -54,4 +56,4 @@ Prototype kits exist for **Med Tech** (Field Triage, Injury Stabilize), **Logist
 
 ---
 
-*Sources: GDD 5.0 A3, A4, A5, Appendix B; code `Scripts/Companions/*`, `Scripts/Pioneers/*`, `Scripts/Echoes/*`; git log Jun 30 – Sep 13, 2026; `DMG_Combat_Plan_v2.md` §24–25.*
+*Sources: GDD 5.0 A3, A4, A5, A8, Appendix B; design answers (Sep 30, 2026); code `Scripts/Companions/*`, `Scripts/Pioneers/*`, `Scripts/Echoes/*`; git log Jun 30 – Sep 13, 2026; `DMG_Combat_Plan_v2.md` §24–25.*

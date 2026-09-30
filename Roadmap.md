@@ -96,7 +96,8 @@ W0 data schemas → W1 main map shell → W2 first regions (B6/B1/B2) and first 
 
 ### Other
 - **Xbox and PlayStation** versions (after PC and Mac).
-- **Rebreather:** the mask comes off automatically in some areas (oxygen is needed in most).
+- **Rebreather:** the mask comes off automatically in some areas (oxygen is needed in most). Planned as script plus VFX and audio; no model work yet.
+- **Starting state before release:** reset the code's testing values (200 AC, level 5, starting items) to 0 AC, level 1 and no inventory, and start Kade with his 2 companions instead of the old starter-companion screen.
 - A second map for underground passages.
 - Equippable environmental suit gear.
 - Purification Hub depth (Saturation and Strain).

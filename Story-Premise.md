@@ -6,9 +6,9 @@
 
 **Io, 2160.** Jupiter's volcanic moon is one of the most dangerous places in the Solar System: sulfur storms, radiation, lava and ice, and a surface that never holds still.
 
-You are **Kade**: a terraformer, mercenary, jack of all trades and entrepreneur, with a risky space-cowboy personality. Kade's last employer abandoned him on Mars. He escaped with two survivors, was picked up by a freighter, and took a new job on Io.
+You are **Kade**: a terraformer, mercenary, jack of all trades and entrepreneur, with a risky space-cowboy personality. Kade's last employer abandoned him on Mars. He escaped with two survivors, was picked up by a freighter, and took a new job on Io. Those two survivors land on Io with him as his first companions.
 
-The job has three parts: discover what happened to the other expeditions, survey Io for human survival and terraforming, and mine. On Io, Kade becomes the leader of a small base camp and the captain of its expeditions. Earlier expeditions to Io failed, and their traces are scattered across the surface: collapsed habitats, wrecked rigs, abandoned labs and emergency broadcasts that nobody answered. Imprints of those lost people, called **Neural Echoes**, can still be found out there, and they can be rescued and brought home.
+The job has three parts: discover what happened to the other expeditions, survey Io for human survival and terraforming, and mine. On Io, Kade becomes the leader of a small base camp and the captain of its expeditions. Earlier expeditions to Io failed, and their traces are scattered across the surface: collapsed habitats, wrecked rigs, abandoned labs and emergency broadcasts that nobody answered. Imprints of those lost people, called **Neural Echoes**, can still be found out there in an ethereal form. Restore one to corporeal form and it can join your base camp. Apart from Kade's two fellow survivors, that's the only way to gain companions.
 
 Your job isn't just to survive. It's to prove that humanity can build a permanent home here. You'll lead expeditions into the unknown, rescue Echoes, grow a base camp of companions who depend on you, and uncover what Io has been hiding. Early on, a **mysterious dormant machine** becomes the key to a much older story, and the **Memory Cores** tied to it set off **Resonance Events**: short, world-changing moments that reshape the moon and your base camp.
 
@@ -31,7 +31,7 @@ The journey takes Kade from **survivor** to **explorer**, then **leader**, then 
 
 ## Status
 
-Kade's background, the Mars escape and the Io job are locked (Sep 30, 2026). The rest of the narrative direction is still being chosen from several candidate story packages, so everything else is **TBD**.
+Kade's background, the Mars escape, the Io job and the two starting companions are locked (Sep 30, 2026). The rest of the narrative direction is still being chosen from several candidate story packages, so everything else is **TBD**.
 
 See also: [World and Setting](World-and-Setting) · [Game Overview](Game-Overview)
 

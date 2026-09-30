@@ -8,7 +8,7 @@ Survival is the foundation of the game: *"Survival is the foundation. Discovery 
 
 The player has four core pools: **health, energy, stamina and oxygen**. Max values scale with level (see [Progression and Skills](Progression-and-Skills)).
 
-- **Oxygen** is needed in most areas. You breathe from tanks, and when they're empty you get **deprivation effects** and lose health. In some areas Kade's **Rebreather** mask comes off automatically (design lock; not in the build yet).
+- **Oxygen** is needed in most areas. You breathe from tanks, and when they're empty you get **deprivation effects** and lose health. In some areas Kade's **Rebreather** mask comes off automatically (design lock; planned as script plus visual and audio effects, with no model work yet; not in the build yet).
 - **Stamina** is spent by activities such as climbing.
 - Pools are tuned in [Genesis Studio](Genesis-Studio) → **Stats & Pools** and **Survival**.
 

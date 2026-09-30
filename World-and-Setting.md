@@ -55,8 +55,8 @@ In the current build, an **Io clock** runs a **30-hour Io day**, where one real 
 
 ## Economy and people
 
-- **Aether Credits (AC)** are the only currency. You spend them at vendors on supplies, recruits and gear.
-- The **base camp** grows outward from its Command Center. Companions are either workers or skilled specialists. Skilled companions include rescued **Neural Echoes**, imprints of Io's lost expeditions and earlier inhabitants.
+- **Aether Credits (AC)** are the only currency. You spend them at vendors on supplies and gear.
+- The **base camp** grows outward from its Command Center. Companions are either workers or skilled specialists. Kade lands with two companions, the survivors of the Mars escape. Every other companion is a rescued **Neural Echo**, an imprint of Io's lost expeditions and earlier inhabitants, restored from ethereal to corporeal form.
 
 See also: [Survival](Survival) · [AI and Creatures](AI-and-Creatures) · [Story Premise](Story-Premise)
 

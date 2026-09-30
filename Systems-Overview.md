@@ -58,7 +58,7 @@ This page lists every major system in *Dark Matter: Genesis* and its current sta
 | Creatures (DMI) | ✅ | Malbers-based creatures with brain profiles, e.g. the Sulfur Hound with its sulfur spit attack | [AI and Creatures](AI-and-Creatures#creatures) |
 | Pets | 🟡 | Pet Manager, taming, Pets tab. The design target is to fold pets into companions | [AI and Creatures](AI-and-Creatures#pets) |
 | Companions and expedition trio | ✅ | Follow, combat, class abilities, roster, switchable trio | [Companions and Echoes](Companions-and-Echoes) |
-| Neural Echoes | ✅ | Procedurally generated Echoes you can rescue and add to your roster | [Companions and Echoes](Companions-and-Echoes#neural-echoes) |
+| Neural Echoes | ✅ | Procedurally generated Echoes you find in ethereal form and restore to corporeal form; the only companions beyond Kade's starting two | [Companions and Echoes](Companions-and-Echoes#neural-echoes) |
 | Base-22 aggregate simulation and Command Center shelter | 🔵 | Aggregate base simulation for up to 22 companions, with storm shelter and injury/heal | [Companions and Echoes](Companions-and-Echoes) |
 | Companion roles, buffs, commands, bond (combat plan) | 🔵 | Phase 11 of the combat plan | [Combat Plan](Combat-Plan) |
 | Multiplayer party (up to 3 members, DLC) | 🔵 | Slot-based party design only. No networking yet | [Roadmap](Roadmap) |
@@ -114,11 +114,9 @@ This page lists every major system in *Dark Matter: Genesis* and its current sta
 
 ## Where docs and code differ
 
-On **Sep 30, 2026** the project's design docs (GDD 5.0 Appendix B plus a new B6 status section, Game Summary, Game Breakdown, the Building scope plan and tickets, and the README) were updated to match the build. The earlier drift is fixed: save version 23, the building system and Genesis Studio, three live building styles, and streamed terrain. Resolved the same day: the main scene is **Dark Matter Genesis v1.6.5**; platforms are **PC and Mac first, Xbox and PlayStation later**; NavMesh isn't used (the legacy helper scripts are unused leftovers). These open points remain:
+On **Sep 30, 2026** the project's design docs (GDD 5.0 Appendix B plus a new B6 status section, Game Summary, Game Breakdown, the Building scope plan and tickets, and the README) were updated to match the build. The earlier drift is fixed: save version 23, the building system and Genesis Studio, three live building styles, and streamed terrain. Resolved the same day: the main scene is **Dark Matter Genesis v1.6.5**; platforms are **PC and Mac first, Xbox and PlayStation later**; NavMesh isn't used (the legacy helper scripts are unused leftovers). Also resolved: the code's new-game start (200 AC, level 5, starting items) is a set of testing values, to be reset before release to 0 AC, level 1 and no inventory; the old starter-companion screen is a retired leftover, since Kade lands with 2 companions; and the Rebreather is script and effects only for now (the auto mask-off is planned as script plus VFX and audio, with no model work yet). This open point remains:
 
 - **Building design vs build:** the scope plan still describes a 1 m grid, multitool construction and drain-while-holding as its target. The build uses a 4 m lattice, Hold B with the hotbar, and pays when the hold completes. See [Building System](Building-System#design-docs-vs-build).
-- **Starter AC:** the design is 0 AC and no inventory at a new game. The code still sets a small starter grant (200 AC), and the starter-companion screen shows an old credit label. Code follow-up TBD.
-- **Rebreather:** oxygen is needed in most areas, and the Rebreather mask should come off automatically in some. That behaviour isn't in the code yet.
 
 ---
 

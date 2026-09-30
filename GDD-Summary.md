@@ -45,14 +45,15 @@ The 80/20 rule, reusable system hierarchy (one interaction system, one inventory
 |------|------|
 | **Platforms** | PC and Mac first (keyboard and mouse, optional gamepad). Xbox and PlayStation later, with gamepad-first parity. No mobile |
 | **Economy** | Aether Credits (AC) only. Player starts with 0 AC and no inventory. Optional in-app purchases later would be AC only. |
+| **Start** | Level 1, 0 AC, no inventory. The code's current start values (200 AC, level 5, starting items) are testing values, to be reset before release |
 | **Tech** | Unity 6 + **HDRP**. **No NavMesh** (a few legacy helper scripts are unused leftovers). Aggregate base simulation. **UI Toolkit** for all player-facing UI |
 | **Art** | Full-scale AAA, semi-high-definition art. Modular pieces with attachments and material swaps where useful. |
-| **Survival** | Oxygen is needed in most areas. In some areas Kade's Rebreather mask comes off automatically. Four pressures: Radiation, Cold/Heat (**one thermal meter**), Volcano, Sulfur |
+| **Survival** | Oxygen is needed in most areas. In some areas Kade's Rebreather mask comes off automatically (script and effects only for now). Four pressures: Radiation, Cold/Heat (**one thermal meter**), Volcano, Sulfur |
 | **Weather (A2b)** | 10 events. Only a **Sulfur Storm** or **Resonance Supercell** fully pauses the base |
 | **Threats** | Alien life forms and AI androids. Weighted random surface encounters with patrol routes |
-| **Roster** | Up to 25: about 12–13 workers, about 12–13 skilled. Trio of 3 on expeditions, up to 22 at base |
+| **Roster** | Kade lands with 2 companions (the Mars survivors); every other companion is a restored Echo. Up to 25: about 12–13 workers, about 12–13 skilled. Trio of 3 on expeditions, up to 22 at base |
 | **Base** | Building damage **injures, never kills** base companions |
-| **Echoes** | Rescue, don't buy. Procedurally generated. Can be lost permanently. Local save only, no trading |
+| **Echoes** | Found in ethereal form and restored to corporeal form; the only source of companions beyond the starting two. Procedurally generated. Can be lost permanently. Local save only, no trading |
 | **Classes** | Architect Engineer, Science Specialist, Combat Tactician, Infiltrator Scout, Med Tech, Logistics Officer, Salvage Engineer, Communications Officer |
 | **Weapons** | Each weapon owns its base stats. Category skills apply to all weapons of a type. Ammo changes ballistics, VFX and status only |
 | **Buildings** | Lite Building for the base camp now, full materialization later. **Building Control Panels:** Overview / Companions / Production / Craft / Changes. Journal Craft is the recipe library only |
@@ -60,7 +61,7 @@ The 80/20 rule, reusable system hierarchy (one interaction system, one inventory
 | **HUD** | Oxygen, four exposure indicators, weather alert, threat awareness, AC, base status, hotbar/toolbar |
 | **AI** | Gameplay AI is authored logic. **No in-game language models** |
 
-**Open questions** (from the GDD): terrain strategy, the exact starter companion offer list, and polish for Science Specialist and Med Tech kits.
+**Open questions** (from the GDD): terrain strategy and polish for Science Specialist and Med Tech kits.
 
 ## 8. Progress (Appendix B, refreshed Sep 30, 2026)
 

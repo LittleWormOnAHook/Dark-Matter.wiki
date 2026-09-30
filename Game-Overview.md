@@ -4,7 +4,7 @@
 
 ## The pitch
 
-You play **Kade**: a terraformer, mercenary, jack of all trades and entrepreneur with a risky space-cowboy streak. Abandoned on Mars, Kade escaped with two survivors, was picked up by a freighter and took a new job on Io: find out what happened to the other expeditions, survey Io for human survival and terraforming, and mine. Along the way Kade leads humanity's push to prove it has a future there. The goal isn't just to scrape by. It's to rebuild under brutal conditions. You manage oxygen (needed in most areas) and environmental pressures (radiation, cold/heat, volcanism, sulfur) while dynamic Io weather rolls in: sulfur storms, ion lightning, ash gales, lava surges, geyser bursts and tremors. You also face alien life forms and hostile AI androids. You gather, craft, fight on the surface and grow a base camp, while a switchable **trio** of skilled companions heads out on expeditions with you.
+You play **Kade**: a terraformer, mercenary, jack of all trades and entrepreneur with a risky space-cowboy streak. Abandoned on Mars, Kade escaped with two survivors, was picked up by a freighter and took a new job on Io: find out what happened to the other expeditions, survey Io for human survival and terraforming, and mine. The two survivors come with him as his first companions. Along the way Kade leads humanity's push to prove it has a future there. The goal isn't just to scrape by. It's to rebuild under brutal conditions. You manage oxygen (needed in most areas) and environmental pressures (radiation, cold/heat, volcanism, sulfur) while dynamic Io weather rolls in: sulfur storms, ion lightning, ash gales, lava surges, geyser bursts and tremors. You also face alien life forms and hostile AI androids. You gather, craft, fight on the surface and grow a base camp, while a switchable **trio** of skilled companions heads out on expeditions with you.
 
 > *"The game is not about surviving on Io. It is about proving that humanity deserves a future there."* (GDD 5.0)
 
@@ -19,6 +19,7 @@ You play **Kade**: a terraformer, mercenary, jack of all trades and entrepreneur
 | **Engine** | Unity 6 (6000.4) with HDRP, running on the studio's own framework, **The World Engine** |
 | **Platforms** | PC and Mac first (keyboard and mouse, optional gamepad). Xbox and PlayStation later, with gamepad-first parity. No mobile |
 | **Studio** | Dark Matter Studios (solo developer, AI-assisted production) |
+| **Starting state** | Level 1, 0 AC and no inventory. Kade lands with 2 companions (the Mars survivors). More companions only come from Neural Echoes restored from ethereal to corporeal form |
 | **Currency** | Aether Credits (AC) only. Player starts with 0 AC and no inventory. Optional in-app purchases later would be AC only. |
 | **Art** | Full-scale AAA, semi-high-definition art. Modular pieces with attachments and material swaps where useful. |
 | **Release date** | TBD |

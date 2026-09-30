@@ -22,7 +22,7 @@ From the fields in `GameSaveData` and the build/storage save helpers:
 - **Inventory:** slots, unlocked rows, hotbar/toolbar selection, active weapon and whether it's drawn
 - **Progression:** level, XP, skill points, allocated skills and ranks, one-time XP claims, achievements
 - **Knowledge:** quest progress, discovered recipes and pending recipe scrolls, scanned discoveries, identified resources, NPC-directions keywords, **map fog of war**
-- **People:** **Aether Credits**, starter companion choice, skilled companions and workers, expedition **trio**, base aggregate state, **Echo chronicle**
+- **People:** **Aether Credits**, an old starter-companion field (a retired leftover), skilled companions and workers, expedition **trio**, base aggregate state, **Echo chronicle**
 - **Pets:** owned pets, toolbar pet, taming progress
 - **Base and vehicles:** **Building Control Panel** operations (assigned companions, production queues), vehicles (fuel, shield, health), power generators
 - **Placed build pieces** (Sep 26): piece type and pose, surface items, generator fuel and on/off state, Build Hub level and zone anchor
