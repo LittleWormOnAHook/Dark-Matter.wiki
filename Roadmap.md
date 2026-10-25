@@ -1,5 +1,8 @@
 # Roadmap
 
+> **Updated Oct 25, 2026.** Shipped since Sep 30 (editor and tech): Sky & Orbit (night sky, aurora, eclipse shadows, sky sliders); Realtime Indirect lighting polish; Rock Blend fade, shadow lift and base AO suppression; hit marks and blood FX variants; carve tooling; the Combat Director and engagement profiles; menu roots unified under `Tools/Dark Matter Genesis/`; the [Dev Manual](Dev-Manual-00-Index). Next: Dev Manual pass 2 (Survival, Player, Companions, Crafting, UI, Building, Audio, Rendering).
+
+
 Dates are approximate and come from the project's git history on branch `cursor/wip-clean-20260919` (latest commit Sep 28, 2026; working tree scanned Sep 30, 2026). Future items have no dates. **No release date has been set (TBD).**
 
 ## ✅ Shipped

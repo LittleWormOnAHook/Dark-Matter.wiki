@@ -2,6 +2,10 @@
 
 Welcome to the wiki for **Dark Matter: Genesis**, a companion-driven survival RPG set on Jupiter's moon Io in 2160, made by Dark Matter Studios.
 
+## Dev Manual (for developers)
+
+- **[Dev Manual Index](Dev-Manual-00-Index)**: every Genesis Studio tab, tool, menu path and asset path, with settings, ranges, presets and rules (updated Oct 25, 2026)
+
 ## The Game
 
 **Start here**

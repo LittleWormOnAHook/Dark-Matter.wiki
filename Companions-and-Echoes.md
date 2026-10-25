@@ -57,3 +57,63 @@ Prototype kits exist for **Med Tech** (Field Triage, Injury Stabilize), **Logist
 ---
 
 *Sources: GDD 5.0 A3, A4, A5, A8, Appendix B; design answers (Sep 30, 2026); code `Scripts/Companions/*`, `Scripts/Pioneers/*`, `Scripts/Echoes/*`; git log Jun 30 – Sep 13, 2026; `DMG_Combat_Plan_v2.md` §24–25.*
+
+## Companions (Combat Player Manual)
+
+_Merged from the former [Companions](Companions) page on Oct 25, 2026._
+
+
+You don't have to fight alone. Up to **three companions**, the **Pioneers**, can join your party. They think the same way enemies do (they see, hear, remember and have personalities), except they're on your side.
+
+### Roles and party buffs
+
+Each companion has a **role** that gives your whole party a buff. The same buff **doesn't stack twice**, so two Medics won't double your regen.
+
+| Role | Party buff | What they bring |
+|---|---|---|
+| **Tactician** | **+10% party damage** | **Marks weak points** |
+| **Medic** | **Health regeneration** | **Revives** downed allies |
+| **Tank** | **+15% poise** | **Draws enemy attention** |
+| **Infiltrator** | **+20% backstab/crit** | **Quieter movement** |
+| **Engineer** | **+15% power/plasma regen** | **Deploys a turret** |
+| **Marksman** | **Weak-point damage** | **Highlights targets at long range** |
+
+These numbers are starting examples and may change.
+
+### The cost of company
+
+- **Every companion adds noise.** A full party is harder to hide.
+- **Clashing personalities** (say, a Reckless companion with a Cautious one) cost a little effectiveness **until their bond grows**.
+- Companions **draw from shared ammo and plasma**.
+
+### Giving commands
+
+Use the **command radial / D-Pad**:
+
+| Command | What it does |
+|---|---|
+| **Follow** | Stay with you |
+| **Hold** | Stay put |
+| **Attack my target** | Focus whoever you're fighting |
+| **Fall back** | Retreat to safety |
+| **Use ability** | Trigger their role ability |
+
+Each companion will also get **one unique signature action** later.
+
+### Downed, not dead
+
+Companions who take too much damage are **downed, not dead**. **You or a Medic** can revive them. They **only die if left down too long**, so get to them quickly.
+
+### Bond
+
+Fighting side by side raises a companion's **bond level**. Higher bond unlocks **stronger buffs** and **combo moves**, like your **Tank staggering an enemy so you can finish it**. Later, companions may even help build **Momentum toward team finishers**.
+
+### They play fair
+
+Companions share the fight the same way enemies do: they take turns attacking alongside you rather than swarming, so a party makes fights smarter, not just bigger.
+
+> **Tip:** Tank + Medic + Tactician is a forgiving first party. The Tank holds attention, the Medic keeps everyone up, and the Tactician marks weak points for your Laser.
+
+---
+
+[← Weapon Upgrades](Weapon-Upgrades) · [Home](Home) · [Party and Co-op →](Party-and-Co-op)

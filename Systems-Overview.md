@@ -1,5 +1,8 @@
 # Systems Overview
 
+> **Updated Oct 25, 2026.** New since Sep 30: Io **Sky & Orbit** (Jupiter Height / Sky Rotation sliders, eclipse shadows from Jupiter Shine, night sky and aurora), **Realtime Indirect + polish** lighting, **Rock Blend** ground fade / shadow lift / base AO suppression, enemy **hit marks and blood FX**, **carve** surface damage. The editor reference for all systems is the [Dev Manual](Dev-Manual-00-Index).
+
+
 This page lists every major system in *Dark Matter: Genesis* and its current status. Status comes from the **code on the `cursor/wip-clean-20260919` branch and git history** (latest commit Sep 28, 2026), plus a deeper scan of the working tree on **Sep 30, 2026** (no code changes since Sep 28). The project's design docs were synced to the build the same day. Where they still say something different, this page follows the code and notes the difference.
 
 **Status key:** ✅ **Shipped** = playable in the prototype today · 🟡 **In progress** = partly there, or being actively worked on · 🔵 **Planned** = designed, not built yet

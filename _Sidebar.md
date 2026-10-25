@@ -22,6 +22,27 @@
   - [Genesis Studio](Genesis-Studio)
   - [Combat Plan](Combat-Plan)
 
+**Dev Manual**
+
+- [Index](Dev-Manual-00-Index)
+- [Getting Started](Dev-Manual-01-Getting-Started)
+- [World](Dev-Manual-02-World)
+- [Combat](Dev-Manual-03-Combat)
+- [Environment](Dev-Manual-04-Environment)
+- [Survival](Dev-Manual-05-Survival)
+- [Player](Dev-Manual-06-Player)
+- [Companions](Dev-Manual-07-Companions)
+- [Crafting](Dev-Manual-08-Crafting)
+- [Controls](Dev-Manual-09-Controls)
+- [UI](Dev-Manual-10-UI)
+- [Building](Dev-Manual-11-Building)
+- [Audio](Dev-Manual-12-Audio)
+- [Rendering](Dev-Manual-13-Rendering)
+- [PCG Rocks & Rock Blend](Dev-Manual-14-PCG-Rocks)
+- [Menu Index](Dev-Manual-15-Menu-Index)
+- [Other Studios (stub)](Dev-Manual-16-Other-Studios)
+- [Rules and Gotchas](Dev-Manual-17-Rules-and-Gotchas)
+
 **Combat Player Manual**
 
 - [About This Manual](About-This-Manual)
@@ -31,13 +52,13 @@
 - [Momentum and Overdrive](Momentum-and-Overdrive)
 - [Finishers](Finishers)
 - [The Sick Stick](Sick-Stick)
-- [Weapons](Weapons)
+- [Weapons](Weapons-and-Ammo)
 - [Elements and Combos](Elements)
 - [Body Damage](Body-Damage)
 - [Environment, Stealth and Noise](Environment-and-Stealth)
 - [Skill Tree](Skill-Tree)
 - [Weapon Upgrades](Weapon-Upgrades)
-- [Companions](Companions)
+- [Companions](Companions-and-Echoes)
 - [Party and Co-op](Party-and-Co-op)
 - [Enemies and Factions](Enemies-and-Factions)
 - [Tips and Tactics](Tips-and-Tactics)

@@ -1,5 +1,8 @@
 # Combat Plan (Planned)
 
+> **Updated Oct 25, 2026.** The authoritative plan is `Assets/_Project/Documentation/Design/Combat/DMG_Combat_Plan_v2.md` (**v2.4**: Phase 3 accepted, Phase 4 Combat Director next). Editor tuning for every combat tab (Combat Core, Ranged, Hit Marks, Carve, AI & awareness, Director & tokens, Enemy Types) is in [Dev Manual: Combat](Dev-Manual-03-Combat).
+
+
 **Status:** 🔵 **Planned, not built yet.** Master Plan v2, dated Sep 29, 2026. Every number is a starting value that will be exposed in [Genesis Studio](Genesis-Studio).
 
 The plan describes one modular, data-driven framework for combat, AI, companions and encounters. It covers enemies, elites, bosses, creatures, androids, companions and later multiplayer party members.
